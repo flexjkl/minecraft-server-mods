@@ -1,0 +1,477 @@
+hash-format = "sha256"
+
+[[files]]
+file = "AdvancementPlaques-1.21.1-neoforge-1.6.8.jar"
+hash = "a24674330b8de59a02e0ebe4dd81fcff15d90e8c1cdcc32980d73c1cab050933"
+
+[[files]]
+file = "BiomesOPlenty-neoforge-1.21.1-21.1.0.14.jar"
+hash = "99e4edeacfd7c9b0992144988df4f190dcb7955a7cc1e7323715505b3579bc9b"
+
+[[files]]
+file = "Continents_26.2_v1.1.14.jar"
+hash = "35a5dfe6789f37c12c966eb27c16c07e19d797088ed99d02a4e6e4f687fef1b0"
+
+[[files]]
+file = "CreativeCore_NEOFORGE_v2.13.59_mc1.21.1.jar"
+hash = "680848c9288935d4458524b98bff0114dd46827e0938734dcb64190bb1b204cf"
+
+[[files]]
+file = "DiagonalFences-v21.1.1-1.21.1-NeoForge.jar"
+hash = "361d1025a8a81f8e77d21da5332bd8390c80c316bae256f8513de97c9f6c9970"
+
+[[files]]
+file = "DiagonalWindows-v21.1.1-1.21.1-NeoForge.jar"
+hash = "2c36dd055872aa7643f2a4cc787c998dcddf62910d17c4a166d250f6d55e6cbe"
+
+[[files]]
+file = "ElysiumAPI-1.21.1-2.0.1.jar"
+hash = "5deb92540de983319693e8022ad9389052f31f60c81440bfca29bcc8000a6759"
+
+[[files]]
+file = "EyesInTheDarkness-1.21.1-1.4.8.jar"
+hash = "c901522c77c35880c6701f555927f438652878d3a3a92da55029bd7c350fe385"
+
+[[files]]
+file = "FallingTree-1.21.1-1.21.1.11.jar"
+hash = "70ee147602d2239e7a093e166fdf0c0abcef959d5d457c0f8f3669ef9b483dc4"
+
+[[files]]
+file = "FarmersDelight-1.21.1-1.3.2.jar"
+hash = "8ff438d62e1fce61542945faae45975d823e04bd6e73a07a121ea05ce2f03de7"
+
+[[files]]
+file = "GlitchCore-neoforge-1.21.1-2.1.0.0.jar"
+hash = "9362e2faacc6c864a91c5d0f452305fe7a496aa6c91131af63d021f1baa773a7"
+
+[[files]]
+file = "HopoBetterRuinedPortals-1.21.1-1.21.3-1.4.4b.jar"
+hash = "c1e68c98ea538167ca7d4ac530c254e9d5dd400bee408b0d72574b3c7f29e14b"
+
+[[files]]
+file = "Iceberg-1.21.1-neoforge-1.3.2.jar"
+hash = "0d620c975619b04110b94a73d5b42d252563ff59c1eae9d21ab2ee7e38460a3c"
+
+[[files]]
+file = "ItemPhysic_NEOFORGE_v1.8.19_mc1.21.1.jar"
+hash = "3b7da31141f43480180a43e59af76f503295c4a0316a0fda23f1c5b21df0d0e5"
+
+[[files]]
+file = "Jadens-Nether-Expansion-2.4.1-1.21.1.jar"
+hash = "3077fde34f60edd4fe181c88d58fc8c5a89017de670018f9e5da5c774edbf26e"
+
+[[files]]
+file = "Kiwi-1.21.1-NeoForge-15.8.7.jar"
+hash = "f1222ac3773b2814d40ee6e77129bb27a29d82ec76d7a878ba23d3f5f9f8a392"
+
+[[files]]
+file = "KotlinLangForge-2.12.1-k2.4.10-3.0+neoforge.jar"
+hash = "1c509bc039c6729a6243c0727c3a405adb1dc9062519369d127a6b2c6db4044a"
+
+[[files]]
+file = "LegendaryTooltips-1.21.1-neoforge-1.5.5.jar"
+hash = "8ba2bc2cb894e48d8e7520d41c72ef7f429659c3ee58b029f4899c760b958493"
+
+[[files]]
+file = "MagnificentBastions-neoforge-1.21.1-1.1.1.jar"
+hash = "76d4b3bd0ff61d1689fb796f78d1afdb05ffeaa1da7fc50d13b2d8ba4a8b949d"
+
+[[files]]
+file = "MerchantMarkers-1.21.1-neoforge-1.3.6.jar"
+hash = "9bff6b2d78714189335ffef2253d13e398b6f248562197fb7495581175cc2ece"
+
+[[files]]
+file = "MossyLib-1.5.0+1.21.1+neoforge.jar"
+hash = "05257d2df5be62a51b2949ce2811444339fbd66ba475eab61f26ea6407dd1248"
+
+[[files]]
+file = "OreExcavation-NeoForge-1.21.1-1.16.43.jar"
+hash = "bc34445e726f354e4f7c8d1f8981080d5ab95286eda8cb43719fc937c488789b"
+
+[[files]]
+file = "PassableFoliage-1.21.1-NeoForge-9.1.3.jar"
+hash = "c04855fb17ca71d2a698b680952f9ea9e9bb2e4dc7e1eac6c9172daf59fc47ac"
+
+[[files]]
+file = "Prism-1.21.1-neoforge-1.0.11.jar"
+hash = "b6a1e585416c48d7d9fa53fc12c67122ad1f3a6965202b51d4e2c643ffca61c2"
+
+[[files]]
+file = "PuzzlesLib-v21.1.52-1.21.1-NeoForge.jar"
+hash = "00069866c4c6bb67ee5192d1b425d46e6a1601dc598e61bd10b67ba5fa8b029c"
+
+[[files]]
+file = "SimplyTooltips-neoforge-0.1.3.jar"
+hash = "ea21464cfd363efe2965cdf801b82b37ecda83e93051193f4830783ead723518"
+
+[[files]]
+file = "Steam_Rails-1.8.2-neoforge-mc1.21.1.jar"
+hash = "35aa19305ded43a6bf1d7271f3a99670043fa7cba5d3d5c9e5b54a7c07c44906"
+
+[[files]]
+file = "TerraBlender-neoforge-1.21.1-4.1.0.8.jar"
+hash = "edb34c388fe17ea88d0a7fd11174bbf8ae8f28a4c8ce886f1bf9a5cf0ebc36b8"
+
+[[files]]
+file = "The_Undergarden-1.21.1-0.9.7.jar"
+hash = "ce0dc123cc7d2d245886cf246764a23fa1c9f0834a286a5294222e6f311e6f39"
+
+[[files]]
+file = "YungsApi-1.21.1-NeoForge-5.1.6.jar"
+hash = "08e1d21690d3213a4c62de6b6cf79f3527afb2e72e0cad0e1848d46eb8f682ca"
+
+[[files]]
+file = "YungsBetterDesertTemples-1.21.1-NeoForge-4.1.5.jar"
+hash = "2c3191ad447092cc7873a06e92f16bd3e2ff9dc31e93268b8893d06dd89e1fd6"
+
+[[files]]
+file = "YungsBetterDungeons-1.21.1-NeoForge-5.1.4.jar"
+hash = "61816c3b7c9d92c6b44f93dce87ceb0a22827f20285d5d9c4d10d519d734de04"
+
+[[files]]
+file = "YungsBetterEndIsland-1.21.1-NeoForge-3.1.2.jar"
+hash = "8005f1ea798d09fc05dad07a21ed1f393a523a718197cdbd37b1ce6d9a17e4a4"
+
+[[files]]
+file = "YungsBetterJungleTemples-1.21.1-NeoForge-3.1.2.jar"
+hash = "a0d57b78c7a1891796f342b1f09c214bc27bedf0a3a894f029dfdb2db9f813d0"
+
+[[files]]
+file = "YungsBetterMineshafts-1.21.1-NeoForge-5.1.1.jar"
+hash = "5625930dfb3240820d6e4ecf55fff0c39f70ce782fad117a4d418251184c7be0"
+
+[[files]]
+file = "YungsBetterNetherFortresses-1.21.1-NeoForge-3.1.5.jar"
+hash = "5450a64a7036237f449496837e08f3e5b3aa1d7974a10df43944172def75d8ff"
+
+[[files]]
+file = "YungsBetterOceanMonuments-1.21.1-NeoForge-4.1.2.jar"
+hash = "cdcf8fe0e08c75261048d43c6ed4898972d23e096dd04a2524c136f06416ab02"
+
+[[files]]
+file = "YungsBetterStrongholds-1.21.1-NeoForge-5.1.3.jar"
+hash = "a9cab2fc01538368862365691f7d215309801aed0b390351681b6b60a1db7b58"
+
+[[files]]
+file = "YungsBetterWitchHuts-1.21.1-NeoForge-4.1.1.jar"
+hash = "888b1e6d1ada21982a75abfb4afb040c9bc2cc68777ec5fcd1199b978e3d4f8d"
+
+[[files]]
+file = "YungsExtras-1.21.1-NeoForge-5.1.1.jar"
+hash = "0cd26474e514f5dc3114aaf5ec7e049bcd285f0c5db191bb45223193f35df70d"
+
+[[files]]
+file = "alfinolib-2.0.0-neoforge-1.21.1.jar"
+hash = "2dbe23111b7262920090113caa458c9cd66d4e82bb4d2582059acf5fa4391d5f"
+
+[[files]]
+file = "animal_armor_trims-neoforge-1.21-2.0.0.jar"
+hash = "4f7690067b1882419f0567d605b80d3f159ae7dad230fc137fd63cb032c85192"
+
+[[files]]
+file = "appleskin-neoforge-mc1.21-3.0.9.jar"
+hash = "38b48dd6231341c9f964ce6e42c57ec866c6cc8f72bec938390a59bafb3922df"
+
+[[files]]
+file = "architectury-13.0.8-neoforge-1.21.jar"
+hash = "5ec578f814e8cca87aeffa6e424032e78d9ea5ea6b603dd834c2dc13c31141ee"
+
+[[files]]
+file = "betterarcheology-neoforge-1.21.1-1.3.9.jar"
+hash = "b972bf4f95bfc48103a0f8e2112d565703cff2bd9cdb0f016caf159febb6986c"
+
+[[files]]
+file = "bettercombat-neoforge-2.3.2-1.21.1.jar"
+hash = "afb1f28271ee3b622947f533aa754bb22ed67edd4940a3e9fdf2cca1edb7b8a9"
+
+[[files]]
+file = "caravans-neoforge-1.21.1-3.0.0.jar"
+hash = "f17a67f99b0ef5ba8829c59d30fd2ed7e2d35f41a20ad37636cb0c6a57275626"
+
+[[files]]
+file = "cloth-config-15.0.140-neoforge.jar"
+hash = "65e722e0d98431a07c45f8bdd8d529a217cc8c175fde1740248bd5c1b4f3c0d4"
+
+[[files]]
+file = "comforts-neoforge-9.0.5-1.21.1.jar"
+hash = "6b0fd35a1349107e08a45539adbde9683bb203febc43a3305f6fc4ac73e59615"
+
+[[files]]
+file = "coroutil-neoforge-1.21.0-1.3.8.jar"
+hash = "9b32bcf2c793d33b93b5d4739c0dc4b64231025c7dc5fe40732b66d7cf4b2826"
+
+[[files]]
+file = "corpse-neoforge-1.21.1-1.1.13.jar"
+hash = "f61e750eb2cb49867483d34d6630e02597a52e41680fc38d1c65ece4ef36fd2b"
+
+[[files]]
+file = "create-1.21.1-6.0.10.jar"
+hash = "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+
+[[files]]
+file = "create-aeronautics-bundled-1.21.1-1.3.0.jar"
+hash = "482c90e0e6fe72f33fe7abb079e5fda581cd660ee53c38c44448a64283e1044c"
+
+[[files]]
+file = "create-gunsmithing-1.21.1-1.4.9.jar"
+hash = "d9e00c7e9cc5dec11455d42dd0f6d78418ce2213c4740ca8bec6b1e0e73adf1d"
+
+[[files]]
+file = "create-stuff-additions1.21.1_v2.1.4a.jar"
+hash = "3e93a9930e49bc3f8ae5cf5e45f5e9065860ea708365f8ed4336289295b66893"
+
+[[files]]
+file = "createaddition-1.6.0.jar"
+hash = "41876c3780b70365a1848994d146a73423cc19fbe86485885795d9e7d855e7e9"
+
+[[files]]
+file = "createbigcannons-5.11.7+mc.1.21.1.jar"
+hash = "ea017ab94637032d039899d88404838d173fa0e6286657cae6a6c3af459e87ca"
+
+[[files]]
+file = "createdieselgenerators-1.21.1-1.3.16.jar"
+hash = "e04eba6ea9b959f0e8fdfe2aeceafd445ccd777a0a0e5aacd011123d49cdffcd"
+
+[[files]]
+file = "customskinloader_universal-15.1.jar"
+hash = "c8769a38b3cc1da2a7b2f5827d1a53a24cd1ef6d0784b1eb545569f5882a2ffb"
+
+[[files]]
+file = "diagonalwalls-v21.1.2-1.21.1-neoforge.jar"
+hash = "9ea9e986a09f72c5a40b0ec571c64b802e16f0b4d15b0be452c1d71ceddd1726"
+
+[[files]]
+file = "dungeons-and-taverns-v4.4.4-NeoForge.jar"
+hash = "1db28e89e0cb76aebe9e40955d1866e8ac1779575d15c2a1e250ac804a762d05"
+
+[[files]]
+file = "dynamiccrosshair-9.11-1.21.1-neoforge.jar"
+hash = "2259d04512cccce9796e6975483e3ddf48f69678dbf42b7e9cff38da3095f4f0"
+
+[[files]]
+file = "dynamiclights-1.21.1.2NF.jar"
+hash = "065ac4275f0d8f823892310bc3774655512f55f36ba97c4544b323b4da67bf0e"
+
+[[files]]
+file = "emotecraft-for-MC1.21.1-2.4.12-neoforge.jar"
+hash = "8cff63e900acd55bb39d41978cc2a70a974e326e2038c30ff20ccfde4c953a43"
+
+[[files]]
+file = "endersdelight-1.3.0-1.21.1-neoforge.jar"
+hash = "2210b5d3c7ce22ba8ffb6f70bb620c838a4b514a4cbd40a6a2b74b529199b5c0"
+
+[[files]]
+file = "entityculling-neoforge-1.12.3-mc1.21.1.jar"
+hash = "a56939ac00f863e561c6e366561ccab75c30456ec35d15ecf754e5a6fa9571c4"
+
+[[files]]
+file = "ferritecore-7.0.3-neoforge.jar"
+hash = "d87ea28262715ebff45b8a82d493e6b468e7a4521bc021df5d88302196d030a8"
+
+[[files]]
+file = "foxmaycry-neoforge-1.21.1-1.0.2.jar"
+hash = "4a380a93f5b9ba16ed72069f1bac9b92007bbab8e0ef2994aa22b33e90be0206"
+
+[[files]]
+file = "fragmentum-neoforge-1.21.1-2.2.4.jar"
+hash = "15951685cdf983b3ddd4118d64aa87fe2715ba13492866c339e5a7ab77b7e52a"
+
+[[files]]
+file = "fzzy_config-0.7.6+1.21+neoforge.jar"
+hash = "4e5cc1438087b0bc0276969e88b9ad0bdf2bcc60d6caf5fe79e18947d7a29050"
+
+[[files]]
+file = "geckolib-neoforge-1.21.1-4.9.2.jar"
+hash = "5e548466af9ab6aca7a91a7c7d4dc0dc8bc385e22958aed5da0e7bebd0fa3fba"
+
+[[files]]
+file = "hollowmarch-1.4.0-mc1.21.1-neoforge_1.jar"
+hash = "30a2bb92a287018c9931d2bdba5b972a63cd3b279ab4a11bd86021aa8baea285"
+
+[[files]]
+file = "homesteads-3.0.1-for-neoforge-1.21.1.jar"
+hash = "604be9223c248258388c637e942f355107a0cbc850a2e37b6ca2cd85f02cc71a"
+
+[[files]]
+file = "illagersweararmor-1.21.1-2.4.0_1.jar"
+hash = "e9a75deae444923cefda3f901c3212a9b9657c8ef40a857cc900578d5080b872"
+
+[[files]]
+file = "immersive_armors-1.7.6-1.21.1-neoforge.jar"
+hash = "e9b6f1975ca5e1d92d73f60c5a86fe2d45d6be43497e3c1d013afe495e298ccc"
+
+[[files]]
+file = "iris-neoforge-1.8.14-beta.1+mc1.21.1.jar"
+hash = "60d5f8bf52f25e9986440f4a4270a6bd986d9cff994510e1108ac1547063b314"
+
+[[files]]
+file = "jdamageindicators-neoforge-1.21.1-2.4.0.jar"
+hash = "47797d6667a3b6908e98f4ce1c096c2bc6a54c17208956021f1d78ead844b5c9"
+
+[[files]]
+file = "jei-1.21.1-neoforge-19.39.0.368.jar"
+hash = "ac27623a1e425a05f95f170eea94974d26ea68ca2037e5695176fb66a090de84"
+
+[[files]]
+file = "kotlinforforge-5.12.0-all.jar"
+hash = "2785a4dd6de5c6c56065fd8eb789c82771bd2ee773c30794c23160a3b2c39139"
+
+[[files]]
+file = "lithostitched-1.8.1-neoforge-21.1.jar"
+hash = "e0da669fa5facc61a09b9b7bae21b322993de1fcd1eb05787adffb7309598cca"
+
+[[files]]
+file = "lodestone-1.21.1-1.8.2.jar"
+hash = "cc961af6a77391628378c1c838e521415fa895062b13def493d27234ca527f3e"
+
+[[files]]
+file = "lootr-neoforge-1.21.1-1.11.37.122.jar"
+hash = "fd330d69bb0740d2833ad91784ee5f8b0e4c5d8dbee379e60e93ca2d1c252fce"
+
+[[files]]
+file = "mca-neoforge-7.7.22-1.21.1.jar"
+hash = "c5c76d7994a206dace8a3e5b52228af377f31ede33eb1e1b7d2915ffa6db2544"
+
+[[files]]
+file = "mobsuseshields-1.0.0-1.21.1.jar"
+hash = "436e3bec0fe16bcf5e640bf7b10b28e01886b94bb1008fd1bd0027f67e23f5a4"
+
+[[files]]
+file = "monolib-neoforge-1.21-1.3.0.jar"
+hash = "c68011cdc9570d2d2c4af3c3e31fec1d98ec1f69346e19748cc0c594ce574725"
+
+[[files]]
+file = "moonlight-1.21.1-3.9.9-neoforge.jar"
+hash = "7ad98af240f5fd09d78dcd64cea709d27febc342c83edf8f51da3fe21320b8bf"
+
+[[files]]
+file = "mru-1.0.19+LTS+1.21.1+neoforge.jar"
+hash = "ed025100de31f5635d48a5a0cc4bc9c701d885bf3777e0c2ad8af5f2cad4601a"
+
+[[files]]
+file = "musketmod-1.21.1-neoforge-1.5.4.jar"
+hash = "93caf8783b88f1dfd9b3cb38e4838d2984a09aad0aa64a62b43ff37999652800"
+
+[[files]]
+file = "mynethersdelight-1.21.1-1.10.2.jar"
+hash = "002678f15ae0e61805d3bbd0bc8c7d7f683d63e6ab479ff8fb2518514134c4c2"
+
+[[files]]
+file = "naturalist-2.1.3-neoforge-1.21.1.jar"
+hash = "dc16917c379aca0d9090dc50ebb7ad3ac548da31cb9926e0118c8b62020bc2be"
+
+[[files]]
+file = "neurolib-0.3.3-1.21.1.jar"
+hash = "8b828ead10f90da43df10c6391bc2e3d2a9c31cda0eeb4da0f3bb85a77e19950"
+
+[[files]]
+file = "ntgl-1.21.1-3.1.8.jar"
+hash = "f395e740fe8186a58c9c03d0382609003e5ec995c3e598dffc7ff3aa9bb48f88"
+
+[[files]]
+file = "oceansdelight-neoforge-1.0.4-1.21.1.jar"
+hash = "30fec2263f77bcd4002995d9fc127a911c964317dbd0e3c54e348954d1722d38"
+
+[[files]]
+file = "oracle_index-neoforge-1.3.1.jar"
+hash = "775e1982dd479e7e353c17404288150d838d51b616a3abe58378acb3c774a78a"
+
+[[files]]
+file = "owo-lib-neoforge-0.12.15.5-beta.1+1.21.jar"
+hash = "de6ed336bd80154b7241a7b3276694befc1c94550add8bcdfe7f82e5172fd13d"
+
+[[files]]
+file = "player-animation-lib-forge-2.0.4+1.21.1.jar"
+hash = "dbe5de45f5cd60c0e5e47af14e6d564534a98456e973cf670cb881f6938eee92"
+
+[[files]]
+file = "preloading-tricks-3.7.3.jar"
+hash = "b108b4a27707cbe01061f1a844a9afb4a77a3b42b2a221e6fa592d46f9d576b1"
+
+[[files]]
+file = "resourcefulconfig-neoforge-1.21-3.0.11.jar"
+hash = "25b4f3502d25c535004acd4a9420272fff01d2f1e2df352239fec93fdab005d4"
+
+[[files]]
+file = "resourcefullib-neoforge-1.21-3.0.12.jar"
+hash = "5e36f2c69de008dc5795f730c84ab767688f15c810944b585485349a0c911261"
+
+[[files]]
+file = "ritchiesprojectilelib-2.1.2+mc.1.21.1-neoforge.jar"
+hash = "cc509060833736fb650aa4c36b1ce33a7eeeb9ca6e9f8e80a7c951c9e7487b24"
+
+[[files]]
+file = "sable-neoforge-1.21.1-2.0.3.jar"
+hash = "da6c3b66238586603d1dcaa2afb012d36815fbce0a2d5938fbb2936701d42279"
+
+[[files]]
+file = "simplyswords-neoforge-1.63.0-1.21.1.jar"
+hash = "4619dcf1501fc82c1a52acd4c88a466436f5c1d7d2bccc0932912a12b0bc5198"
+
+[[files]]
+file = "smallships-neoforge-1.21.1-2.0.0-b2.1.jar"
+hash = "423d81eaeccf32088ed0b42a3a1c0976695fa5ab99c2b6b1d4c5706537fcbf62"
+
+[[files]]
+file = "sodium-neoforge-0.8.12-mc1.21.1.jar"
+hash = "2f9e69ec9521e657100ef83b3bdf3f18dba6078d57f9853722d7643a577b2266"
+
+[[files]]
+file = "sophisticatedbackpacks-1.21.1-3.25.71.1997.jar"
+hash = "769832c57ce9da537e4d96260166cb4114c8c6e26d3abc24d369ff36fc6f4a16"
+
+[[files]]
+file = "sophisticatedcore-1.21.1-1.4.77.2173.jar"
+hash = "f4a60dce693d0baf53d73b54a2df361aa861aaeda70f69e734c7053a9085edb1"
+
+[[files]]
+file = "sophisticatedsorter-1.0.7.jar"
+hash = "444a5ed6a3affab4e1522d1f3430c2f8e21173f28f7645eb7508ed6d6d6084ab"
+
+[[files]]
+file = "sunken-spires-1.0.jar"
+hash = "502971b4de3685c75445fe43e9ddfb98b3795d6680e6aa405e0d98564dc3c697"
+
+[[files]]
+file = "supplementaries-neoforge-1.21.1-3.6.8.jar"
+hash = "0dd0445af35aa15ad012833c4b8024d2ed70320d1ace0316d2f5b684b06a997d"
+
+[[files]]
+file = "tia-neoforge-1.21-1.2.1.jar"
+hash = "6b157d1ff7d7973d9c53a41f06906b6c0a30cec5bd4a852e8c0f55f078a14382"
+
+[[files]]
+file = "twilightforest-1.21.1-4.8.3345-universal.jar"
+hash = "493da16d10210f9f53a3c33b3d8fcb4ae9b14016ee420d753c894562bd9aba35"
+
+[[files]]
+file = "valhelsia_core-neoforge-1.21.1-1.1.6.jar"
+hash = "ee9e4bf0d1b3d714b09f432b7bdb4efd2ecd50480776e0f8de1bca746c02bb7a"
+
+[[files]]
+file = "valhelsia_furniture-neoforge-1.21-1.1.0.jar"
+hash = "342a735f1f86e383a36698d92b1734b6d0e36baffbb20790b102607bc8a22c79"
+
+[[files]]
+file = "valhelsia_structures-neoforge-1.21.1-1.1.2.jar"
+hash = "7a1b792e8b4339e8ed5fe6968edb05745e6debaeb182096604154dfd97046628"
+
+[[files]]
+file = "watut-neoforge-1.21.0-1.2.7.jar"
+hash = "b1aac4b9832e16439ee86f27814f7b6a42f2f6bea0ea6949dfffffcd0599d88c"
+
+[[files]]
+file = "weaponmaster_ydm-1.21.1-neoforge-4.2.7.jar"
+hash = "af0de505aef99fa9feca6b969932b28b834f4663dcb95c12bf65dccbe304a605"
+
+[[files]]
+file = "xaerominimap-neoforge-1.21.1-26.3.0.jar"
+hash = "3ee7a14bf90976eb6eb86adeeb8318dd4e6c2a30c2b04bdf7a6198e5830c5850"
+
+[[files]]
+file = "xaeroworldmap-neoforge-1.21.1-1.43.0.jar"
+hash = "b1ce7b0e47ab3a01976625c9a635acc5fc5e4d5252015b30b7985b2844e0e12c"
+
+[[files]]
+file = "yet_another_config_lib_v3-3.8.21.21.1-neoforge.jar"
+hash = "b5c30321b46cfaa521645a04aff89d2804d8167a25bb23ad4b1ae8da73093a2f"
