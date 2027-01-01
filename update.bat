@@ -2,13 +2,12 @@
 chcp 65001 >nul
 title Обновление сборки Minecraft
 
-:: Укажите прямую ссылку на ваш pack.toml
-set PACK_URL=https://github.io
+set PACK_URL=https://raw.githubusercontent.com/flexjkl/minecraft-server-mods/master/pack.toml
 
-:: Скачиваем загрузчик packwiz, если его еще нет в папке
 if not exist "packwiz-installer-bootstrap.jar" (
-    echo Скачиваю packwiz-installer-bootstrap.jar...
-    curl -L -s -o packwiz-installer-bootstrap.jar "https://github.com/packwiz/packwiz-installer-bootstrap/releases/download/v0.0.3/packwiz-installer-bootstrap.jar"
+    echo [ОШИБКА] Не удалось обновить сборку. Отсутствует packwiz-installer-bootstrap.jar.
+	pause
+	exit /b 1
 )
 
 echo Проверяю обновления сборки...
