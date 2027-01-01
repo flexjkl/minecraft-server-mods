@@ -1,0 +1,12 @@
+/.git/**
+/.github/**
+/.gitignore
+/.packwizignore
+
+/packwiz.exe
+/modpack-update-flow.txt
+
+/update.bat
+/packwiz.json
+/packwiz-installer.jar
+/packwiz-installer-bootstrap.jar
