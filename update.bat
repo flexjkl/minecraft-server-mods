@@ -4,14 +4,30 @@ title Обновление сборки Minecraft
 
 set PACK_URL=https://raw.githubusercontent.com/flexjkl/minecraft-server-mods/master/pack.toml
 
-if not exist "packwiz-installer-bootstrap.jar" (
-    echo [ОШИБКА] Не удалось обновить сборку. Отсутствует packwiz-installer-bootstrap.jar.
-	pause
-	exit /b 1
+set BOOTSTRAP_DIR=packwiz
+set BOOTSTRAP=packwiz-installer-bootstrap.jar
+set BOOTSTRAP_URL=https://github.com/packwiz/packwiz-installer-bootstrap/releases/download/v0.0.3/packwiz-installer-bootstrap.jar
+
+if not exist "%BOOTSTRAP_DIR%" mkdir "%BOOTSTRAP_DIR%"
+cd /d "%BOOTSTRAP_DIR%"
+
+if not exist "%BOOTSTRAP%" (
+    echo Файл %BOOTSTRAP% не найден. Создаю папку и скачиваю установщик...
+    curl -L --fail --progress-bar "%BOOTSTRAP_URL%" -o "%BOOTSTRAP%"
+    
+    if %errorlevel% neq 0 (
+        echo.
+        echo [ОШИБКА] Не удалось скачать packwiz-installer-bootstrap.jar. Проверьте интернет или доступность GitHub.
+        if exist "%BOOTSTRAP%" del "%BOOTSTRAP%"
+        pause
+        exit /b 1
+    )
+    echo Установщик успешно загружен!
+    echo.
 )
 
 echo Проверяю обновления сборки...
-java -jar packwiz-installer-bootstrap.jar "%PACK_URL%"
+java -jar "%BOOTSTRAP%" --pack-folder .. "%PACK_URL%"
 
 if %errorlevel% neq 0 (
     echo.
