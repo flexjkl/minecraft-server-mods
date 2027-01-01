@@ -393,6 +393,10 @@ file = "packwiz.json"
 hash = "9275e462775e97f6cad97352cbd295857484052a67f013b1f37db257826b0a09"
 
 [[files]]
+file = "packwizignore"
+hash = "0ef278aeb1a86c8e5adf008ae883cbc9185b5aaf2dd9a316cbf6cd1648df2c0d"
+
+[[files]]
 file = "player-animation-lib-forge-2.0.4+1.21.1.jar"
 hash = "dbe5de45f5cd60c0e5e47af14e6d564534a98456e973cf670cb881f6938eee92"
 
