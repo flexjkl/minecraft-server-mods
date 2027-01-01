@@ -269,10 +269,6 @@ file = "ferritecore-7.0.3-neoforge.jar"
 hash = "d87ea28262715ebff45b8a82d493e6b468e7a4521bc021df5d88302196d030a8"
 
 [[files]]
-file = "foxmaycry-neoforge-1.21.1-1.0.2.jar"
-hash = "4a380a93f5b9ba16ed72069f1bac9b92007bbab8e0ef2994aa22b33e90be0206"
-
-[[files]]
 file = "fragmentum-neoforge-1.21.1-2.2.4.jar"
 hash = "15951685cdf983b3ddd4118d64aa87fe2715ba13492866c339e5a7ab77b7e52a"
 
