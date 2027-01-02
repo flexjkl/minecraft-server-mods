@@ -1,0 +1,2 @@
+cd C:\Minecraft\server\BURMALDA\mods\packwiz.exe
+.\packwiz refresh
